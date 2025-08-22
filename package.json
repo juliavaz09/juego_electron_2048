@@ -1,0 +1,25 @@
+{
+  "name": "mi-juego-electron",
+  "version": "1.0.0",
+  "description": "Mi primer juego con Electron",
+  "main": "main.js",
+  "author": "Julia",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^37.3.1",
+    "electron-builder": "^24.0.0"
+  },
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "build": {
+    "appId": "com.julia.juego2048",
+    "productName": "Juego 2048",
+    "win": {
+      "target": "nsis",
+      "forceCodeSigning": false
+    }
+  }
+}
